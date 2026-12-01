@@ -177,6 +177,33 @@ export const projectsCopy = {
     'A selection of client work — React Native apps and frontend builds for retail, fashion, and consumer brands.',
 };
 
+export const npmPackages = [
+  {
+    name: 'react-native-rtl-ltr-swiper',
+    version: '1.0.2',
+    description: 'A FlatList-based RTL & LTR swiper for React Native.',
+    tags: ['React Native', 'Swiper', 'RTL & LTR'],
+    npm: 'https://www.npmjs.com/package/react-native-rtl-ltr-swiper',
+    repo: 'https://github.com/vikashwebb/react-native-rtl-ltr-swiper',
+  },
+  {
+    name: 'multi-nation-input',
+    version: '1.1.2',
+    description:
+      'International phone input with country picker and validation. Works on React Native (iOS/Android) and web via react-native-web.',
+    tags: ['React Native', 'Web', 'Phone input'],
+    npm: 'https://www.npmjs.com/package/multi-nation-input',
+    repo: 'https://github.com/vikashwebb/multi-nation-input',
+  },
+];
+
+export const npmPackagesCopy = {
+  label: 'Open source',
+  title: 'Published npm packages',
+  subtitle:
+    'Libraries I have built and published — installable with npm, open source on GitHub.',
+};
+
 export const skillIcons = {
   HTML: '/images/skills/html5.png',
   CSS: '/images/skills/css3.png',
