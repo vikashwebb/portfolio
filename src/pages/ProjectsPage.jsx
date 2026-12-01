@@ -8,6 +8,7 @@ import { projects, projectsCopy, npmPackages, npmPackagesCopy } from '../data/si
 export default function ProjectsPage() {
   return (
     <main>
+      {/* Selected projects hidden for now — uncomment to show again.
       <PageHeader
         label={projectsCopy.label}
         title={projectsCopy.title}
@@ -23,15 +24,16 @@ export default function ProjectsPage() {
           </div>
         </div>
       </section>
+      */}
 
-      <section className="section section--alt" aria-labelledby="npm-packages">
+      <PageHeader
+        label={npmPackagesCopy.label}
+        title={npmPackagesCopy.title}
+        subtitle={npmPackagesCopy.subtitle}
+      />
+
+      <section className="section">
         <div className="container">
-          <p className="section-label">{npmPackagesCopy.label}</p>
-          <h2 id="npm-packages" className="section-title">
-            {npmPackagesCopy.title}
-          </h2>
-          <p className="section-subtitle">{npmPackagesCopy.subtitle}</p>
-
           <div className="npm-grid">
             {npmPackages.map((pkg, i) => (
               <motion.article
@@ -93,7 +95,6 @@ export default function ProjectsPage() {
         .npm-grid {
           display: grid;
           gap: 1.25rem;
-          margin-top: 2rem;
         }
         @media (min-width: 768px) {
           .npm-grid { grid-template-columns: repeat(2, 1fr); }

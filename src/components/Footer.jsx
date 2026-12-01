@@ -33,11 +33,14 @@ export default function Footer() {
           <a href={site.social.linkedin} target="_blank" rel="noopener noreferrer">
             LinkedIn
           </a>
-          <a href={site.social.codepen} target="_blank" rel="noopener noreferrer">
+          {/* <a href={site.social.codepen} target="_blank" rel="noopener noreferrer">
             CodePen
-          </a>
+          </a> */}
           <a href={site.social.medium} target="_blank" rel="noopener noreferrer">
             Medium
+          </a>
+          <a href={site.social.npm} target="_blank" rel="noopener noreferrer">
+            npm
           </a>
           <a href={`mailto:${site.email}`}>Email</a>
         </nav>

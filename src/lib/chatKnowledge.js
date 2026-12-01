@@ -49,8 +49,8 @@ export function getChatReply(rawInput) {
     return `${site.availability}. Email ${site.email} or call ${site.phone}.`;
   }
 
-  if (matchAny(q, ['github', 'linkedin', 'social', 'codepen'])) {
-    return `Links:\n• GitHub: ${site.social.github}\n• LinkedIn: ${site.social.linkedin}\n• CodePen: ${site.social.codepen}\n• Medium: ${site.social.medium}`;
+  if (matchAny(q, ['github', 'linkedin', 'social', 'npm', 'medium'])) {
+    return `Links:\n• GitHub: ${site.social.github}\n• LinkedIn: ${site.social.linkedin}\n• Medium: ${site.social.medium}\n• npm: ${site.social.npm}`;
   }
 
   return `I can help with **about**, **services**, **skills**, **blog**, and **contact**. Try: "What services do you offer?" or "What is your email?"`;

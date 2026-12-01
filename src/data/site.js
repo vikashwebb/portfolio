@@ -19,8 +19,9 @@ export const site = {
   social: {
     github: 'https://github.com/vikashwebb',
     linkedin: 'https://www.linkedin.com/in/vikashwebb/',
-    codepen: 'https://codepen.io/coderV',
+    // codepen: 'https://codepen.io/coderV',
     medium: 'https://medium.com/@vikashwebb',
+    npm: 'https://www.npmjs.com/~vikashwebb',
   },
   mediumFeed:
     'https://api.rss2json.com/v1/api.json?rss_url=https://medium.com/feed/@vikashwebb',
@@ -31,7 +32,7 @@ export const about = {
   story: {
     title: 'My story',
     paragraphs: [
-      'I started my career as a web designer and developer, and over the years I have grown into a frontend and mobile engineer. I have shipped e-commerce websites, brand sites, and React Native apps for real clients across retail, fashion, and consumer brands.',
+      'I started my career as a web designer and developer in September 2020, and over the past six years I have grown into a frontend and mobile engineer. I have shipped e-commerce websites, brand sites, and React Native apps for real clients across retail, fashion, and consumer brands.',
       'My work is rooted in engineering discipline: clean, maintainable code, performance budgets, and interfaces that are accessible and dependable. I work well as part of a team, and I take ownership of delivery — from the first mockup to the deployed product.',
       'Based in Noida, India, I am passionate about new technologies and design. I have strong creative and analytical skills, a keen eye for detail, and I genuinely enjoy turning ideas into products that make people’s lives easier.',
     ],
@@ -39,14 +40,14 @@ export const about = {
   mobile: {
     title: 'From web to mobile — and back',
     paragraphs: [
-      'My foundation is web design and development, and I have since specialized in cross-platform mobile development with React Native. That dual background means I can take a product from a web presence to a native-feeling mobile app, and keep both experiences consistent.',
+      'My foundation is web design and development, and since 2020 I have specialized in cross-platform mobile development with React Native. That dual background means I can take a product from a web presence to a native-feeling mobile app, and keep both experiences consistent.',
       'I care about the details that matter to users: fast load times, smooth interactions, and interfaces that simply work on any device.',
     ],
   },
   portrait: '/images/about/AboutMe.jpeg',
   secondaryImage: '/images/about/about2.webp',
   stats: [
-    { value: '3+', label: 'Years experience' }, // TO-FILL: confirm real years (do not inflate)
+    { value: '6+', label: 'Years experience' }, // since Sep 2020
     { value: '6+', label: 'Projects shipped' }, // TO-FILL: confirm real project count
     { value: '2', label: 'Mobile apps launched' },
   ],

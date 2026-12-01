@@ -67,6 +67,7 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Selected projects hidden for now — uncomment to show again.
       <section className="section" aria-labelledby="work-preview">
         <div className="container">
           <p className="section-label">Work</p>
@@ -86,6 +87,7 @@ export default function HomePage() {
           </Link>
         </div>
       </section>
+      */}
 
       <section className="section section--alt" aria-labelledby="explore">
         <div className="container">

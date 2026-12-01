@@ -1,16 +1,22 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, useMotionValue, useSpring, useTransform, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowDown, Github, Linkedin, Codepen } from 'lucide-react';
+import { ArrowDown, Github, Linkedin, Package, Newspaper } from 'lucide-react';
 import { site } from '../data/site';
 import { springs, curves, isCoarsePointer, prefersReducedMotion } from '../lib/motion';
 
-const BOOT_LINES = [
-  { text: '$ vikash-portfolio@2.0.0', cls: 'term-dim' },
-  { text: '$ npm run dev', cls: '' },
-  { text: '✓ ready in 284ms', cls: 'term-ok' },
-  { text: '➜ Local: http://localhost:5173', cls: 'term-accent' },
-];
+function getBootLines() {
+  const host =
+    typeof window !== 'undefined'
+      ? window.location.host
+      : site.url.replace(/^https?:\/\//, '');
+  return [
+    { text: '$ vikash-portfolio@2.0.0', cls: 'term-dim' },
+    { text: '$ npm run dev', cls: '' },
+    { text: '✓ ready in 284ms', cls: 'term-ok' },
+    { text: `➜ live: ${host}`, cls: 'term-accent' },
+  ];
+}
 
 function TypeLine({ text, cls = '', delay = 0, speed = 14, onDone }) {
   const [shown, setShown] = useState(0);
@@ -101,6 +107,7 @@ export default function Hero() {
   }, [progress]);
 
   const headline = `Hey, I'm ${site.name}`;
+  const bootLines = getBootLines();
 
   return (
     <section className="hero" aria-labelledby="hero-heading" ref={heroRef}>
@@ -154,8 +161,14 @@ export default function Hero() {
                   <a href={site.social.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
                     <Linkedin size={20} />
                   </a>
-                  <a href={site.social.codepen} target="_blank" rel="noopener noreferrer" aria-label="CodePen profile">
+                  {/* <a href={site.social.codepen} target="_blank" rel="noopener noreferrer" aria-label="CodePen profile">
                     <Codepen size={20} />
+                  </a> */}
+                  <a href={site.social.medium} target="_blank" rel="noopener noreferrer" aria-label="Medium profile">
+                    <Newspaper size={20} />
+                  </a>
+                  <a href={site.social.npm} target="_blank" rel="noopener noreferrer" aria-label="npm packages">
+                    <Package size={20} />
                   </a>
                 </div>
               </motion.div>
@@ -175,7 +188,7 @@ export default function Hero() {
               <span className="term-dim">zsh — portfolio</span>
             </div>
             <div className="hero__terminal-body">
-              {BOOT_LINES.map((line, i) => (
+              {bootLines.map((line, i) => (
                 <p key={i} className="hero__terminal-line">
                   <TypeLine text={line.text} cls={line.cls} delay={i * 420} />
                 </p>
